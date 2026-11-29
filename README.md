@@ -103,5 +103,10 @@ Don't confuse with
 ```
 define/
 ├── SKILL.md    the skill itself (what Claude reads)
-└── README.md   this page
+├── README.md   this page
+└── LICENSE     MIT
 ```
+
+### License
+
+[MIT](LICENSE): free to use, copy, change and share, as long as the license notice stays with it.
